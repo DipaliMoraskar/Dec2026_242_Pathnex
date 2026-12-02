@@ -1,0 +1,7 @@
+Today we have learned about linux operating system and there commands 
+like today we learn and practice the commands 
+ls with there options 
+cd 
+cat 
+mkdir 
+many more commands
